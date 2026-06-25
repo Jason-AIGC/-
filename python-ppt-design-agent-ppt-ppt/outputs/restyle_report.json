@@ -1,0 +1,51 @@
+{
+  "input": "examples\\messy.pptx",
+  "output": "outputs\\restyled.pptx",
+  "style": "outputs\\template_style.json",
+  "slides": [
+    {
+      "slide_index": 1,
+      "elements": [
+        {
+          "element_id": "element_1",
+          "type": "title",
+          "actions": [
+            "applied_title_style",
+            "positioned_title"
+          ]
+        },
+        {
+          "element_id": "element_2",
+          "type": "text_box",
+          "actions": [
+            "applied_body_style"
+          ]
+        },
+        {
+          "element_id": "element_3",
+          "type": "body",
+          "actions": [
+            "applied_body_style"
+          ]
+        },
+        {
+          "element_id": "element_4",
+          "type": "footer",
+          "actions": [
+            "applied_footer_style"
+          ]
+        },
+        {
+          "element_id": "element_5",
+          "type": "shape",
+          "actions": [
+            "shape_unchanged"
+          ]
+        }
+      ],
+      "warnings": [
+        "title_layout_defaults_used"
+      ]
+    }
+  ]
+}

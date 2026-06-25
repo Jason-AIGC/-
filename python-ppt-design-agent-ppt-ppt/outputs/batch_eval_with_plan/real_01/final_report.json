@@ -1,0 +1,19 @@
+{
+  "template_file": "examples\\template.pptx",
+  "input_file": "examples\\batch_inputs\\real_01.pptx",
+  "output_file": "outputs\\batch_eval_with_plan\\real_01\\restyled.pptx",
+  "template_style_json": "outputs\\batch_eval_with_plan\\real_01\\template_style.json",
+  "deck_analysis_json": "outputs\\batch_eval_with_plan\\real_01\\deck_analysis.json",
+  "restyle_report_json": "outputs\\batch_eval_with_plan\\real_01\\restyle_report.json",
+  "overflow_report_json": "outputs\\batch_eval_with_plan\\real_01\\overflow_report.json",
+  "slide_count": 12,
+  "total_warnings": 24,
+  "warning_summary": {
+    "reflow_overlap_unresolved": 12,
+    "title_not_found": 12
+  },
+  "status": "success",
+  "safe_reflow": true,
+  "generate_plan": true,
+  "layout_plan_json": "outputs\\batch_eval_with_plan\\real_01\\layout_plan.json"
+}

@@ -1,0 +1,23 @@
+{
+  "input_files": {
+    "deck_analysis_json": "outputs\\deck_analysis.json",
+    "restyle_report_json": "outputs\\restyle_report.json",
+    "overflow_report_json": "outputs\\overflow_report.json"
+  },
+  "slides": [
+    {
+      "slide_index": 1,
+      "detected_issues": [
+        "font_inconsistent",
+        "font_size_too_small",
+        "text_overflow_risk",
+        "title_layout_defaults_used"
+      ],
+      "recommended_action": "increase_readability",
+      "recommended_layout": "readability_first",
+      "requires_user_approval": false,
+      "priority": "medium",
+      "reason": "Detected font_inconsistent, font_size_too_small, text_overflow_risk, title_layout_defaults_used; recommended increase_readability."
+    }
+  ]
+}

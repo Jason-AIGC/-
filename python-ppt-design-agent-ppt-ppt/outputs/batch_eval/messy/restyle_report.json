@@ -1,0 +1,71 @@
+{
+  "input": "examples\\batch_inputs\\messy.pptx",
+  "output": "outputs\\batch_eval\\messy\\restyled.pptx",
+  "style": "outputs\\batch_eval\\messy\\template_style.json",
+  "slides": [
+    {
+      "slide_index": 1,
+      "elements": [
+        {
+          "element_id": "element_1",
+          "type": "title",
+          "actions": [
+            "applied_title_style",
+            "positioned_title"
+          ]
+        },
+        {
+          "element_id": "element_2",
+          "type": "text_box",
+          "actions": [
+            "applied_body_style"
+          ]
+        },
+        {
+          "element_id": "element_3",
+          "type": "body",
+          "actions": [
+            "applied_body_style"
+          ]
+        },
+        {
+          "element_id": "element_4",
+          "type": "footer",
+          "actions": [
+            "applied_footer_style"
+          ]
+        },
+        {
+          "element_id": "element_5",
+          "type": "shape",
+          "actions": [
+            "shape_unchanged"
+          ]
+        }
+      ],
+      "warnings": [
+        "title_layout_defaults_used"
+      ],
+      "reflow": {
+        "actions": [
+          {
+            "element_id": "element_1",
+            "type": "title",
+            "action": "fixed_to_title_area"
+          },
+          {
+            "element_id": "element_2",
+            "type": "text_box",
+            "action": "moved_to_content_area"
+          },
+          {
+            "element_id": "element_3",
+            "type": "body",
+            "action": "moved_to_content_area"
+          }
+        ],
+        "warnings": []
+      }
+    }
+  ]
+}

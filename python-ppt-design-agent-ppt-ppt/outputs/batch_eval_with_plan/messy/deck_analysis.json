@@ -1,0 +1,85 @@
+{
+  "file": "examples\\batch_inputs\\messy.pptx",
+  "slide_count": 1,
+  "slide_width_emu": 9144000,
+  "slide_height_emu": 6858000,
+  "slides": [
+    {
+      "slide_index": 1,
+      "elements": [
+        {
+          "element_id": "element_1",
+          "type": "title",
+          "x": 457200,
+          "y": 182880,
+          "width": 7315200,
+          "height": 640080,
+          "text": "Messy Sales Update",
+          "font_name": "Aptos Display",
+          "font_size": 34.0,
+          "font_color": "#1F4E79",
+          "is_bold": true,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_2",
+          "type": "text_box",
+          "x": 914400,
+          "y": 1828800,
+          "width": 2743200,
+          "height": 640080,
+          "text": "Short note",
+          "font_name": "Aptos",
+          "font_size": 14.0,
+          "font_color": "#444444",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_3",
+          "type": "body",
+          "x": 914400,
+          "y": 2743200,
+          "width": 4114800,
+          "height": 731520,
+          "text": "This is a longer body text block that is likely to need review because the content is dense and may not fit cleanly.",
+          "font_name": "Times New Roman",
+          "font_size": 11.0,
+          "font_color": "#444444",
+          "off_canvas": false,
+          "text_overflow_risk": true
+        },
+        {
+          "element_id": "element_4",
+          "type": "footer",
+          "x": 457200,
+          "y": 6492240,
+          "width": 3657600,
+          "height": 274320,
+          "text": "Confidential",
+          "font_name": "Aptos",
+          "font_size": 9.0,
+          "font_color": "#7F7F7F",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_5",
+          "type": "shape",
+          "x": 5943600,
+          "y": 1828800,
+          "width": 1828800,
+          "height": 914400,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        }
+      ],
+      "issues": [
+        "font_inconsistent",
+        "font_size_too_small",
+        "text_overflow_risk"
+      ]
+    }
+  ]
+}

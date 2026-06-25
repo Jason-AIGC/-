@@ -1,0 +1,16 @@
+{
+  "template_file": "examples\\template.pptx",
+  "input_file": "examples\\batch_inputs\\messy.pptx",
+  "output_file": "outputs\\batch_eval\\messy\\restyled.pptx",
+  "template_style_json": "outputs\\batch_eval\\messy\\template_style.json",
+  "deck_analysis_json": "outputs\\batch_eval\\messy\\deck_analysis.json",
+  "restyle_report_json": "outputs\\batch_eval\\messy\\restyle_report.json",
+  "overflow_report_json": "outputs\\batch_eval\\messy\\overflow_report.json",
+  "slide_count": 1,
+  "total_warnings": 1,
+  "warning_summary": {
+    "title_layout_defaults_used": 1
+  },
+  "status": "success",
+  "safe_reflow": true
+}

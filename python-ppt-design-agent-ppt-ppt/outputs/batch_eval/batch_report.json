@@ -1,0 +1,57 @@
+{
+  "total_files": 2,
+  "succeeded_files": [
+    "examples\\batch_inputs\\messy.pptx",
+    "examples\\batch_inputs\\real_01.pptx"
+  ],
+  "failed_files": [],
+  "total_slides": 13,
+  "total_warnings": 25,
+  "average_warnings_per_slide": 1.9231,
+  "warning_summary": {
+    "reflow_overlap_unresolved": 12,
+    "title_layout_defaults_used": 1,
+    "title_not_found": 12
+  },
+  "most_common_warning_types": [
+    {
+      "warning": "reflow_overlap_unresolved",
+      "count": 12
+    },
+    {
+      "warning": "title_not_found",
+      "count": 12
+    },
+    {
+      "warning": "title_layout_defaults_used",
+      "count": 1
+    }
+  ],
+  "files": [
+    {
+      "file": "examples\\batch_inputs\\messy.pptx",
+      "status": "success",
+      "output_dir": "outputs\\batch_eval\\messy_2",
+      "restyled_pptx": "outputs\\batch_eval\\messy_2\\restyled.pptx",
+      "final_report_json": "outputs\\batch_eval\\messy_2\\final_report.json",
+      "slide_count": 1,
+      "total_warnings": 1,
+      "warning_summary": {
+        "title_layout_defaults_used": 1
+      }
+    },
+    {
+      "file": "examples\\batch_inputs\\real_01.pptx",
+      "status": "success",
+      "output_dir": "outputs\\batch_eval\\real_01",
+      "restyled_pptx": "outputs\\batch_eval\\real_01\\restyled.pptx",
+      "final_report_json": "outputs\\batch_eval\\real_01\\final_report.json",
+      "slide_count": 12,
+      "total_warnings": 24,
+      "warning_summary": {
+        "reflow_overlap_unresolved": 12,
+        "title_not_found": 12
+      }
+    }
+  ]
+}

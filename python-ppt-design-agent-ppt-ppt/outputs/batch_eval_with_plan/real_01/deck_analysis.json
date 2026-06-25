@@ -1,0 +1,434 @@
+{
+  "file": "examples\\batch_inputs\\real_01.pptx",
+  "slide_count": 12,
+  "slide_width_emu": 12192000,
+  "slide_height_emu": 6858000,
+  "slides": [
+    {
+      "slide_index": 1,
+      "elements": [
+        {
+          "element_id": "element_1",
+          "type": "text_box",
+          "x": 1198880,
+          "y": 128270,
+          "width": 9799320,
+          "height": 963930,
+          "text": "研途背书介绍",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_2",
+          "type": "image",
+          "x": 404495,
+          "y": 1092200,
+          "width": 6060440,
+          "height": 3383915,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        }
+      ],
+      "issues": []
+    },
+    {
+      "slide_index": 2,
+      "elements": [
+        {
+          "element_id": "element_1",
+          "type": "text_box",
+          "x": 525780,
+          "y": 137795,
+          "width": 2253615,
+          "height": 705485,
+          "text": "老师介绍",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_2",
+          "type": "image",
+          "x": 608965,
+          "y": 1047750,
+          "width": 3581400,
+          "height": 5162550,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_3",
+          "type": "text_box",
+          "x": 4190365,
+          "y": 474980,
+          "width": 4064000,
+          "height": 368300,
+          "text": "实力大咖稳带学，备考不再迷茫",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        }
+      ],
+      "issues": []
+    },
+    {
+      "slide_index": 3,
+      "elements": [
+        {
+          "element_id": "element_1",
+          "type": "shape",
+          "x": 225425,
+          "y": 1431290,
+          "width": 5308600,
+          "height": 2324100,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_2",
+          "type": "text_box",
+          "x": 347980,
+          "y": 3982085,
+          "width": 3222625,
+          "height": 705485,
+          "text": "参考图",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_3",
+          "type": "body",
+          "x": 6898640,
+          "y": 1673860,
+          "width": 4689475,
+          "height": 3138170,
+          "text": "文案：2027的7次上岸机会\n1.10月27年国考\n公告发布\n2.11月国考笔试11.29\n3.12月小联考北京上海天津山东江苏浙江广东四川12.6\n4.12月军队文职考试\n5.1月全国公安联考\n6.3月23省大联笔试3.13\n7.5月西部计划，三支一扶\n8.10月事业单位下半年联考",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        }
+      ],
+      "issues": []
+    },
+    {
+      "slide_index": 4,
+      "elements": [
+        {
+          "element_id": "element_1",
+          "type": "text_box",
+          "x": 608400,
+          "y": 608400,
+          "width": 10969200,
+          "height": 705600,
+          "text": "考公路上不焦虑",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_2",
+          "type": "image",
+          "x": 2748915,
+          "y": 925195,
+          "width": 5151755,
+          "height": 5326380,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        }
+      ],
+      "issues": []
+    },
+    {
+      "slide_index": 5,
+      "elements": [
+        {
+          "element_id": "element_1",
+          "type": "text_box",
+          "x": 843915,
+          "y": 349250,
+          "width": 2450465,
+          "height": 705485,
+          "text": "备考安排",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_2",
+          "type": "shape",
+          "x": 6445885,
+          "y": 3030855,
+          "width": 4073525,
+          "height": 2291715,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_3",
+          "type": "image",
+          "x": 2021840,
+          "y": 2633345,
+          "width": 4278630,
+          "height": 2458720,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_4",
+          "type": "body",
+          "x": 3375660,
+          "y": 686435,
+          "width": 5441950,
+          "height": 1753235,
+          "text": "文案：27年上岸建议——逢考必考，逢考必冲\n11月底（国考）——12月底小联考——2月份大联考\n1次50% 2次75% 3次87.5%4次93.75%\n百天备考——冲国考——精准报岗+冲刺60天=上*岸！\n保省考——基础打牢+补足国考弱点=上*岸！",
+          "off_canvas": false,
+          "text_overflow_risk": true
+        },
+        {
+          "element_id": "element_5",
+          "type": "text_box",
+          "x": 4498975,
+          "y": 5277485,
+          "width": 4064000,
+          "height": 368300,
+          "text": "参考图",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        }
+      ],
+      "issues": [
+        "text_overflow_risk"
+      ]
+    },
+    {
+      "slide_index": 6,
+      "elements": [
+        {
+          "element_id": "element_1",
+          "type": "image",
+          "x": 3801110,
+          "y": 439420,
+          "width": 4435475,
+          "height": 6152515,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_2",
+          "type": "text_box",
+          "x": 608330,
+          "y": 1873885,
+          "width": 2747645,
+          "height": 962660,
+          "text": "基础先行：189课时",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_3",
+          "type": "shape",
+          "x": 608400,
+          "y": 608400,
+          "width": 10969200,
+          "height": 705600,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        }
+      ],
+      "issues": []
+    },
+    {
+      "slide_index": 7,
+      "elements": [
+        {
+          "element_id": "element_1",
+          "type": "image",
+          "x": 4400550,
+          "y": 962025,
+          "width": 3390900,
+          "height": 4933950,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_2",
+          "type": "text_box",
+          "x": 1209675,
+          "y": 2040255,
+          "width": 2616835,
+          "height": 368300,
+          "text": "强化提升：95课时",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        }
+      ],
+      "issues": []
+    },
+    {
+      "slide_index": 8,
+      "elements": [
+        {
+          "element_id": "element_1",
+          "type": "image",
+          "x": 4368800,
+          "y": 331470,
+          "width": 3258185,
+          "height": 6005195,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_2",
+          "type": "text_box",
+          "x": 485775,
+          "y": 1505585,
+          "width": 4064000,
+          "height": 922020,
+          "text": "技巧点拨：55课时\n考前冲刺：50课时直播课",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        }
+      ],
+      "issues": []
+    },
+    {
+      "slide_index": 9,
+      "elements": [
+        {
+          "element_id": "element_1",
+          "type": "text_box",
+          "x": 608400,
+          "y": 608400,
+          "width": 10969200,
+          "height": 705600,
+          "text": "申论双师课程",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_2",
+          "type": "image",
+          "x": 4741545,
+          "y": 925195,
+          "width": 2851150,
+          "height": 5505450,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        }
+      ],
+      "issues": []
+    },
+    {
+      "slide_index": 10,
+      "elements": [
+        {
+          "element_id": "element_1",
+          "type": "text_box",
+          "x": 691585,
+          "y": 347415,
+          "width": 10969200,
+          "height": 705600,
+          "text": "多维辅学严督阵懒癌亦能变自律",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_2",
+          "type": "image",
+          "x": 3272790,
+          "y": 1755775,
+          "width": 3581400,
+          "height": 4152900,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        }
+      ],
+      "issues": []
+    },
+    {
+      "slide_index": 11,
+      "elements": [
+        {
+          "element_id": "element_1",
+          "type": "text_box",
+          "x": 608330,
+          "y": 608330,
+          "width": 7279640,
+          "height": 705485,
+          "text": "省心省力省钱",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_2",
+          "type": "text_box",
+          "x": 1210945,
+          "y": 1553845,
+          "width": 8702040,
+          "height": 788670,
+          "text": "首创“奖学金”，购买课程一年内公务员上*岸，奖励订单全额奖学金",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_3",
+          "type": "image",
+          "x": 2540000,
+          "y": 2342515,
+          "width": 4558665,
+          "height": 3907155,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        }
+      ],
+      "issues": []
+    },
+    {
+      "slide_index": 12,
+      "elements": [
+        {
+          "element_id": "element_1",
+          "type": "text_box",
+          "x": 525145,
+          "y": 335280,
+          "width": 3434080,
+          "height": 705485,
+          "text": "产品核心一图",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_2",
+          "type": "image",
+          "x": 4042410,
+          "y": 763905,
+          "width": 7534910,
+          "height": 5057140,
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_3",
+          "type": "text_box",
+          "x": 5748020,
+          "y": 6003290,
+          "width": 4064000,
+          "height": 368300,
+          "text": "参考图",
+          "off_canvas": false,
+          "text_overflow_risk": false
+        },
+        {
+          "element_id": "element_4",
+          "type": "body",
+          "x": 210185,
+          "y": 1802765,
+          "width": 3909695,
+          "height": 3298825,
+          "text": "文案：01、基础先行189+节，强化提升95+节，技巧点拨55+节，考前冲刺50+节，\n02、用心服务，建立专属档案&入学摸底测试&1v1定制学习计划&1v1选岗规划指导，30min内专业学科答疑&心理疏导，每日时政推送&每月热点汇总&考情公告推送\n03，精编教材，套卷X30，讲义X8，行测演算纸，申论答题本，上岸大礼包\n04.到手仅需498，原价1580，限时特惠",
+          "font_color": "#FF0000",
+          "off_canvas": false,
+          "text_overflow_risk": true
+        }
+      ],
+      "issues": [
+        "text_overflow_risk"
+      ]
+    }
+  ]
+}

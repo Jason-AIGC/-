@@ -1,0 +1,55 @@
+{
+  "color_palette": {
+    "colors": [
+      "#1F4E79",
+      "#444444",
+      "#ED7D31"
+    ],
+    "most_used": [
+      "#1F4E79",
+      "#444444",
+      "#ED7D31"
+    ],
+    "text_colors": [
+      "#1F4E79",
+      "#444444"
+    ],
+    "shape_colors": [
+      "#1F4E79",
+      "#ED7D31"
+    ],
+    "background_colors": []
+  },
+  "font_spec": {
+    "font_families": [
+      "Aptos",
+      "Aptos Display"
+    ],
+    "most_used_family": "Aptos Display",
+    "bold_used": true,
+    "italic_used": false
+  },
+  "font_size_spec": {
+    "sizes": [
+      18.0,
+      34.0
+    ],
+    "most_used_size": 34.0,
+    "min_size": 18.0,
+    "max_size": 34.0
+  },
+  "layout_spec": {
+    "slide_width_emu": 9144000,
+    "slide_height_emu": 6858000,
+    "slide_count": 1,
+    "layouts": [
+      {
+        "name": "Title Only",
+        "slide_count": 1
+      }
+    ],
+    "placeholder_types": [
+      "TITLE (1)"
+    ]
+  }
+}

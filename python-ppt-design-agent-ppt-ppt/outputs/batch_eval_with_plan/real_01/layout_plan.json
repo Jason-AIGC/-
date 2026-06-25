@@ -1,0 +1,155 @@
+{
+  "input_files": {
+    "deck_analysis_json": "outputs\\batch_eval_with_plan\\real_01\\deck_analysis.json",
+    "restyle_report_json": "outputs\\batch_eval_with_plan\\real_01\\restyle_report.json",
+    "overflow_report_json": "outputs\\batch_eval_with_plan\\real_01\\overflow_report.json"
+  },
+  "slides": [
+    {
+      "slide_index": 1,
+      "detected_issues": [
+        "title_not_found",
+        "reflow_overlap_unresolved"
+      ],
+      "recommended_action": "keep_layout",
+      "recommended_layout": "current_layout",
+      "requires_user_approval": false,
+      "priority": "none",
+      "reason": "No layout warnings were detected for this slide."
+    },
+    {
+      "slide_index": 2,
+      "detected_issues": [
+        "title_not_found",
+        "reflow_overlap_unresolved"
+      ],
+      "recommended_action": "keep_layout",
+      "recommended_layout": "current_layout",
+      "requires_user_approval": false,
+      "priority": "none",
+      "reason": "No layout warnings were detected for this slide."
+    },
+    {
+      "slide_index": 3,
+      "detected_issues": [
+        "title_not_found",
+        "reflow_overlap_unresolved"
+      ],
+      "recommended_action": "keep_layout",
+      "recommended_layout": "current_layout",
+      "requires_user_approval": false,
+      "priority": "none",
+      "reason": "No layout warnings were detected for this slide."
+    },
+    {
+      "slide_index": 4,
+      "detected_issues": [
+        "title_not_found",
+        "reflow_overlap_unresolved"
+      ],
+      "recommended_action": "keep_layout",
+      "recommended_layout": "current_layout",
+      "requires_user_approval": false,
+      "priority": "none",
+      "reason": "No layout warnings were detected for this slide."
+    },
+    {
+      "slide_index": 5,
+      "detected_issues": [
+        "text_overflow_risk",
+        "title_not_found",
+        "reflow_overlap_unresolved"
+      ],
+      "recommended_action": "keep_layout",
+      "recommended_layout": "current_layout",
+      "requires_user_approval": false,
+      "priority": "none",
+      "reason": "No layout warnings were detected for this slide."
+    },
+    {
+      "slide_index": 6,
+      "detected_issues": [
+        "title_not_found",
+        "reflow_overlap_unresolved"
+      ],
+      "recommended_action": "keep_layout",
+      "recommended_layout": "current_layout",
+      "requires_user_approval": false,
+      "priority": "none",
+      "reason": "No layout warnings were detected for this slide."
+    },
+    {
+      "slide_index": 7,
+      "detected_issues": [
+        "title_not_found",
+        "reflow_overlap_unresolved"
+      ],
+      "recommended_action": "keep_layout",
+      "recommended_layout": "current_layout",
+      "requires_user_approval": false,
+      "priority": "none",
+      "reason": "No layout warnings were detected for this slide."
+    },
+    {
+      "slide_index": 8,
+      "detected_issues": [
+        "title_not_found",
+        "reflow_overlap_unresolved"
+      ],
+      "recommended_action": "keep_layout",
+      "recommended_layout": "current_layout",
+      "requires_user_approval": false,
+      "priority": "none",
+      "reason": "No layout warnings were detected for this slide."
+    },
+    {
+      "slide_index": 9,
+      "detected_issues": [
+        "title_not_found",
+        "reflow_overlap_unresolved"
+      ],
+      "recommended_action": "keep_layout",
+      "recommended_layout": "current_layout",
+      "requires_user_approval": false,
+      "priority": "none",
+      "reason": "No layout warnings were detected for this slide."
+    },
+    {
+      "slide_index": 10,
+      "detected_issues": [
+        "title_not_found",
+        "reflow_overlap_unresolved"
+      ],
+      "recommended_action": "keep_layout",
+      "recommended_layout": "current_layout",
+      "requires_user_approval": false,
+      "priority": "none",
+      "reason": "No layout warnings were detected for this slide."
+    },
+    {
+      "slide_index": 11,
+      "detected_issues": [
+        "title_not_found",
+        "reflow_overlap_unresolved"
+      ],
+      "recommended_action": "keep_layout",
+      "recommended_layout": "current_layout",
+      "requires_user_approval": false,
+      "priority": "none",
+      "reason": "No layout warnings were detected for this slide."
+    },
+    {
+      "slide_index": 12,
+      "detected_issues": [
+        "text_overflow_risk",
+        "title_not_found",
+        "reflow_overlap_unresolved"
+      ],
+      "recommended_action": "keep_layout",
+      "recommended_layout": "current_layout",
+      "requires_user_approval": false,
+      "priority": "none",
+      "reason": "No layout warnings were detected for this slide."
+    }
+  ]
+}
